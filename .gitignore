@@ -1,8 +1,53 @@
+# Virtual environments
+myenv/
+venv/
+.env/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build artifacts
+*.lib
+*.dll
+*.exe
+*.obj
+*.o
+*.so
+*.dylib
+*.class
+*.jar
+*.war
+*.ear
+
+# Misc
+*.log
+*.tmp
+*.bak
+*.cache
+*.bat
+*.ps1
+*.cfg
+
+# Archives
 *.zip
+
+# Documents
 *.pdf
 *.docx
 *.xlsx
 *.pptx
-*.mat
-/data/
 
+# Data/media
+*.png
+*.jpg
+*.jpeg
+*.mat
+*.npy
+*.npz
+test_32x32.mat
